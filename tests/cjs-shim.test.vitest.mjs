@@ -16,6 +16,8 @@
 import { describe, it, expect } from "vitest";
 import { createRequire } from "node:module";
 import { spawnSync } from "node:child_process";
+import { mkdtempSync, mkdirSync, copyFileSync, writeFileSync, rmSync } from "node:fs";
+import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const require = createRequire(import.meta.url);
@@ -72,5 +74,37 @@ describe("src/index.cjs — what require() returns", () => {
 		expect(out.sameValues).toBe(true);
 		// More than one distinct value, so the shim keeps returning the module object.
 		expect(out.distinct).toBeGreaterThan(1);
+	});
+});
+
+describe("src/index.cjs — a single exported value", () => {
+	// The shim is generic, so exercise its single-value branch against a stub entry: copy it next to a stub
+	// index.mjs that exports one function under a default and a named alias, then require() it in a plain Node process.
+	const root = fileURLToPath(new URL("..", import.meta.url));
+
+	it("returns that value with .default and every ESM name attached, and it stays callable", () => {
+		mkdirSync(join(root, "tmp"), { recursive: true });
+		const dir = mkdtempSync(join(root, "tmp", "shim-single-"));
+		try {
+			copyFileSync(shimPath, join(dir, "index.cjs"));
+			writeFileSync(join(dir, "index.mjs"), "export function fn(x) { return x + 1; }\nexport { fn as default, fn as alias };\n");
+			const script = `
+				const cjs = require("./index.cjs");
+				import("./index.mjs").then((esm) => {
+					console.log(JSON.stringify({
+						isFn: typeof cjs === "function",
+						isDefault: cjs === esm.default,
+						defaultSelf: cjs.default === cjs,
+						names: ["fn", "alias"].every((k) => cjs[k] === cjs),
+						call: cjs(1)
+					}));
+				});
+			`;
+			const res = spawnSync(process.execPath, ["-e", script], { cwd: dir, encoding: "utf8" });
+			expect(res.status, res.stderr).toBe(0);
+			expect(JSON.parse(res.stdout)).toEqual({ isFn: true, isDefault: true, defaultSelf: true, names: true, call: 2 });
+		} finally {
+			rmSync(dir, { recursive: true, force: true });
+		}
 	});
 });
