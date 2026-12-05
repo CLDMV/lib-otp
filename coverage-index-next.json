@@ -1,0 +1,411 @@
+{
+	"version": 1,
+	"commit": "d88c998dfdc00770d06001cbeb9439ff4e393cf6",
+	"files": {
+		"src/bin/otp.mjs": {
+			"constructor": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"readSeedFileDefault": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"defaultIo": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"writeExclusiveDefault": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"isMainScript": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"parseArgs": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"(anonymous_6)": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"checkPositionals": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"toNumber": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"configFrom": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"readStream": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"(anonymous_11)": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"(anonymous_12)": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"(anonymous_13)": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"(anonymous_14)": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"cleanSeed": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"seedFileWarning": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"readSeed": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"nowOf": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"runSeed": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"withWarnings": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"runUri": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"qrFormat": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"runQr": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"runCode": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"runVerify": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"dispatch": [
+				"tests/bin.test.vitest.mjs"
+			],
+			"run": [
+				"tests/bin.test.vitest.mjs"
+			]
+		},
+		"src/enrol.mjs": {
+			"newSeed": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs"
+			],
+			"otpauthUri": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs"
+			],
+			"verifyCode": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/totp.test.vitest.mjs"
+			],
+			"currentCode": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs"
+			]
+		},
+		"src/errors.mjs": {
+			"constructor": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs",
+				"tests/qr-subpath.test.vitest.mjs",
+				"tests/status.test.vitest.mjs",
+				"tests/totp.test.vitest.mjs"
+			]
+		},
+		"src/index.cjs": {
+			"(anonymous_0)": [
+				"tests/dev-condition.test.vitest.mjs"
+			],
+			"(anonymous_1)": [
+				"tests/dev-condition.test.vitest.mjs"
+			]
+		},
+		"src/index.mjs": {},
+		"src/machine.mjs": {
+			"emptyPerson": [
+				"tests/machine.test.vitest.mjs",
+				"tests/status.test.vitest.mjs"
+			],
+			"freezePerson": [
+				"tests/machine.test.vitest.mjs",
+				"tests/status.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"isCount": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"isParseableIso": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"isHardLock": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"personStateProblem": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"isPersonState": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"lockStatus": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"spendThrough": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"convertCounter": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"compactPerson": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"(anonymous_12)": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"(anonymous_13)": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"badEvent": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"requireNow": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"stepOtp": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"lockRefusal": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"prunedWindows": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"(anonymous_19)": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"codeOk": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"codeBad": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"(anonymous_22)": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"startLockout": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"(anonymous_24)": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"windowUse": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"(anonymous_26)": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"adminUnlock": [
+				"tests/machine.test.vitest.mjs"
+			],
+			"tick": [
+				"tests/machine.test.vitest.mjs"
+			]
+		},
+		"src/options.mjs": {
+			"(anonymous_0)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_1)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_3)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_4)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"configProblems": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_6)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_7)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_8)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_9)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_10)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_11)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_12)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_13)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_14)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_15)": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"(anonymous_16)": [
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"parseOtpOptions": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"isOtpMachineConfig": [
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			],
+			"deepFreeze": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/options.test.vitest.mjs"
+			]
+		},
+		"src/qr.mjs": {
+			"renderQr": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/qr-subpath.test.vitest.mjs"
+			]
+		},
+		"src/status.mjs": {
+			"requireNow": [
+				"tests/status.test.vitest.mjs"
+			],
+			"describeUser": [
+				"tests/status.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/status.test.vitest.mjs"
+			],
+			"describeUsers": [
+				"tests/status.test.vitest.mjs"
+			],
+			"(anonymous_4)": [
+				"tests/status.test.vitest.mjs"
+			],
+			"(anonymous_5)": [
+				"tests/status.test.vitest.mjs"
+			],
+			"windowLabel": [
+				"tests/status.test.vitest.mjs"
+			],
+			"formatStatus": [
+				"tests/status.test.vitest.mjs"
+			]
+		},
+		"src/totp.mjs": {
+			"base32Encode": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/totp.test.vitest.mjs"
+			],
+			"base32Decode": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/totp.test.vitest.mjs"
+			],
+			"hotp": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/totp.test.vitest.mjs"
+			],
+			"stepAt": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/machine.test.vitest.mjs",
+				"tests/totp.test.vitest.mjs"
+			],
+			"totpAt": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/totp.test.vitest.mjs"
+			],
+			"safeEqual": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/totp.test.vitest.mjs"
+			],
+			"matchStep": [
+				"tests/bin.test.vitest.mjs",
+				"tests/enrol.test.vitest.mjs",
+				"tests/totp.test.vitest.mjs"
+			]
+		}
+	}
+}
