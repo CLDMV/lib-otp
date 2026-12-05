@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"commit": "d88c998dfdc00770d06001cbeb9439ff4e393cf6",
+	"commit": "940b86d9236847646e8f9c301e54e8343f0c70a2",
 	"files": {
 		"src/bin/otp.mjs": {
 			"constructor": [
