@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/lib-otp
- *	@Filename: /.configs/eslint.config.mjs
+ *	@Filename: .configs/eslint.config.mjs
  *	@Date: 2026-11-12T18:01:43-08:00 (1794535303)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-12T18:03:02-08:00 (1794535382)
+ *	@Last modified time: 2026-12-04T20:34:55-08:00 (1796445295)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
