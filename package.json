@@ -96,22 +96,22 @@
 	"devDependencies": {
 		"@cldmv/configs": "^1.4.0",
 		"@cldmv/eslint-plugin-jsonv": "^1.1.2",
-		"@cldmv/fix-headers": "^2.2.6",
+		"@cldmv/fix-headers": "^2.6.3",
 		"@cldmv/jsonv": "^1.2.2",
 		"@cldmv/prettier-plugin-jsonv": "^1.2.2",
-		"@cldmv/vitest-runner": "^1.6.1",
+		"@cldmv/vitest-runner": "^1.11.6",
 		"@eslint/css": "^2.0.1",
 		"@eslint/js": "^10.0.1",
 		"@eslint/json": "^2.1.1",
 		"@eslint/markdown": "^8.0.3",
 		"@types/node": "^26.6.6",
-		"@vitest/coverage-v8": "^5.1.0",
+		"@vitest/coverage-v8": "^5.1.2",
 		"eslint": "^10.14.0",
 		"globals": "^17.14.0",
 		"prettier": "^3.10.1",
 		"tsup": "^9.0.0",
 		"typescript": "^6.0.3",
-		"vitest": "^5.1.0"
+		"vitest": "^5.1.2"
 	},
 	"overrides": {
 		"katex": ">=0.19.1 <1.0.0",
