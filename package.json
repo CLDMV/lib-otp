@@ -94,9 +94,9 @@
 	},
 	"homepage": "https://github.com/CLDMV/lib-otp#readme",
 	"devDependencies": {
-		"@cldmv/configs": "^1.4.0",
+		"@cldmv/configs": "^1.7.0",
 		"@cldmv/eslint-plugin-jsonv": "^1.1.2",
-		"@cldmv/fix-headers": "^2.6.3",
+		"@cldmv/fix-headers": "^2.6.4",
 		"@cldmv/jsonv": "^1.2.2",
 		"@cldmv/prettier-plugin-jsonv": "^1.2.2",
 		"@cldmv/vitest-runner": "^1.11.6",
