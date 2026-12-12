@@ -28,7 +28,7 @@
 	"module": "./dist/index.mjs",
 	"types": "./types/src/index.d.mts",
 	"bin": {
-		"otp": "./bin/otp.mjs"
+		"otp": "bin/otp.mjs"
 	},
 	"exports": {
 		".": {
