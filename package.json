@@ -94,7 +94,7 @@
 	},
 	"homepage": "https://github.com/CLDMV/lib-otp#readme",
 	"devDependencies": {
-		"@cldmv/configs": "^1.7.0",
+		"@cldmv/configs": "^1.7.1",
 		"@cldmv/eslint-plugin-jsonv": "^1.1.2",
 		"@cldmv/fix-headers": "^2.6.4",
 		"@cldmv/jsonv": "^1.2.2",
@@ -103,7 +103,7 @@
 		"@eslint/css": "^2.0.1",
 		"@eslint/js": "^10.0.1",
 		"@eslint/json": "^2.1.1",
-		"@eslint/markdown": "^8.0.3",
+		"@eslint/markdown": "^9.0.0",
 		"@types/node": "^26.6.6",
 		"@vitest/coverage-v8": "^5.1.2",
 		"eslint": "^10.14.0",
