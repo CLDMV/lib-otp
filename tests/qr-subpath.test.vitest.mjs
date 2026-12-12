@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/lib-otp
- *	@Filename: /tests/qr-subpath.test.vitest.mjs
+ *	@Filename: tests/qr-subpath.test.vitest.mjs
  *	@Date: 2026-11-12T22:03:50-08:00 (1794549830)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-12T23:15:06-08:00 (1794554106)
+ *	@Last modified time: 2026-12-04T20:34:57-08:00 (1796445297)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
