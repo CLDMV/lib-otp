@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/lib-otp
- *	@Filename: /tests/dev-condition.test.vitest.mjs
+ *	@Filename: tests/dev-condition.test.vitest.mjs
  *	@Date: 2026-11-12T18:21:44-08:00 (1794536504)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-12T21:36:51-08:00 (1794548211)
+ *	@Last modified time: 2026-12-04T20:34:57-08:00 (1796445297)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
