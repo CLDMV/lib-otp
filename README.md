@@ -6,13 +6,14 @@ Everything is plain functions over injected inputs: no environment, no filesyste
 
 ## ✨ What's New
 
-### Latest: v0.2.1 (December 2026)
+### Latest: v0.2.2 (December 2026)
 
-- **CJS entry on the shared shim.** `require("@cldmv/lib-otp")` still returns the module object with every export; the entry now follows the same generic shim as the rest of the CLDMV packages and is covered by new tests. The dev toolchain (`@cldmv/fix-headers`, `@cldmv/vitest-runner`, `vitest`, `eslint`) is updated and file headers are restamped. No API or runtime behavior change.
-- [View full v0.2.1 Changelog](https://github.com/CLDMV/lib-otp/blob/master/docs/changelog/v0/v0.2.1.md)
+- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.2, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#32](https://github.com/CLDMV/lib-otp/pull/32), [#34](https://github.com/CLDMV/lib-otp/pull/34)). Dev dependency only; no runtime code changed.
+- [View full v0.2.2 Changelog](https://github.com/CLDMV/lib-otp/blob/master/docs/changelog/v0/v0.2.2.md)
 
 ### Recent Releases
 
+- **v0.2.1** (December 2026) — the CommonJS entry follows the shared CLDMV shim; `require()` still returns every export ([Changelog](https://github.com/CLDMV/lib-otp/blob/master/docs/changelog/v0/v0.2.1.md))
 - **v0.2.0** (November 2026) — `renderQr` moves to the `@cldmv/lib-otp/qr` subpath so the main entry no longer loads `qrcode` ([Changelog](https://github.com/CLDMV/lib-otp/blob/master/docs/changelog/v0/v0.2.0.md))
 - **v0.1.0** (November 2026) — first release: configurable TOTP verification, otpauth/QR enrolment, the per-person lockout machine and the `otp` command line ([Changelog](https://github.com/CLDMV/lib-otp/blob/master/docs/changelog/v0/v0.1.0.md))
 
