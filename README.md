@@ -8,7 +8,7 @@ Everything is plain functions over injected inputs: no environment, no filesyste
 
 ### Latest: v0.2.3 (December 2026)
 
-- **Dev tooling only** — `@cldmv/fix-headers` 2.8.0, `@cldmv/configs` 1.8.0 and `@cldmv/vitest-runner` 2.2.4 ([#36](https://github.com/CLDMV/lib-otp/pull/36), [#38](https://github.com/CLDMV/lib-otp/pull/38), [#39](https://github.com/CLDMV/lib-otp/pull/39), [#40](https://github.com/CLDMV/lib-otp/pull/40), [#41](https://github.com/CLDMV/lib-otp/pull/41)). The pre-commit hook also installs from a git worktree. No runtime code changed.
+- **Dev tooling only** — `@cldmv/fix-headers` 2.9.0, `@cldmv/configs` 1.8.1 and `@cldmv/vitest-runner` 2.2.4 ([#36](https://github.com/CLDMV/lib-otp/pull/36), [#38](https://github.com/CLDMV/lib-otp/pull/38), [#39](https://github.com/CLDMV/lib-otp/pull/39), [#40](https://github.com/CLDMV/lib-otp/pull/40), [#41](https://github.com/CLDMV/lib-otp/pull/41), [#43](https://github.com/CLDMV/lib-otp/pull/43)). The pre-commit hook also installs from a git worktree. No runtime code changed.
 - [View full v0.2.3 Changelog](https://github.com/CLDMV/lib-otp/blob/master/docs/changelog/v0/v0.2.3.md)
 
 ### Recent Releases
