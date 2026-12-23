@@ -6,13 +6,14 @@ Everything is plain functions over injected inputs: no environment, no filesyste
 
 ## ✨ What's New
 
-### Latest: v0.2.2 (December 2026)
+### Latest: v0.2.3 (December 2026)
 
-- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.2, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#32](https://github.com/CLDMV/lib-otp/pull/32), [#34](https://github.com/CLDMV/lib-otp/pull/34)). Dev dependency only; no runtime code changed.
-- [View full v0.2.2 Changelog](https://github.com/CLDMV/lib-otp/blob/master/docs/changelog/v0/v0.2.2.md)
+- **Dev tooling only** — `@cldmv/fix-headers` 2.9.0, `@cldmv/configs` 1.8.1 and `@cldmv/vitest-runner` 2.2.4 ([#36](https://github.com/CLDMV/lib-otp/pull/36), [#38](https://github.com/CLDMV/lib-otp/pull/38), [#39](https://github.com/CLDMV/lib-otp/pull/39), [#40](https://github.com/CLDMV/lib-otp/pull/40), [#41](https://github.com/CLDMV/lib-otp/pull/41), [#43](https://github.com/CLDMV/lib-otp/pull/43)). The pre-commit hook also installs from a git worktree. No runtime code changed.
+- [View full v0.2.3 Changelog](https://github.com/CLDMV/lib-otp/blob/master/docs/changelog/v0/v0.2.3.md)
 
 ### Recent Releases
 
+- **v0.2.2** (December 2026) — `@cldmv/vitest-runner` 2.2.2 (dev dependency only); no runtime change ([Changelog](https://github.com/CLDMV/lib-otp/blob/master/docs/changelog/v0/v0.2.2.md))
 - **v0.2.1** (December 2026) — the CommonJS entry follows the shared CLDMV shim; `require()` still returns every export ([Changelog](https://github.com/CLDMV/lib-otp/blob/master/docs/changelog/v0/v0.2.1.md))
 - **v0.2.0** (November 2026) — `renderQr` moves to the `@cldmv/lib-otp/qr` subpath so the main entry no longer loads `qrcode` ([Changelog](https://github.com/CLDMV/lib-otp/blob/master/docs/changelog/v0/v0.2.0.md))
 - **v0.1.0** (November 2026) — first release: configurable TOTP verification, otpauth/QR enrolment, the per-person lockout machine and the `otp` command line ([Changelog](https://github.com/CLDMV/lib-otp/blob/master/docs/changelog/v0/v0.1.0.md))
